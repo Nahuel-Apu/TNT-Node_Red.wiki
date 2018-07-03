@@ -1,3 +1,5 @@
-![]
-(https://camo.githubusercontent.com/5b3b0c0c8f43adf3e99a144ca51cd64f44ac2f59/687474703a2f2f7777772e756e702e6564752e61722f696d616765732f756e6976657273696461642f6c6f676f2e706e67)
-***
+## Repositorio Taller de Nuevas Tecnologías
+
+En este repositorio se encuentran la resolución de los TP de la materia Taller de Nuevas Tecnologías, que se dicta en la ciudad de Puerto Madryn en quinto año de la Licenciatura en Informática de la ciudad de Puerto Madryn.
+
+En las siguientes secciones se van a encontrar con la referencias a la resolución de cada TP (el proyecto del TP N°1 se encuentra en https://github.com/Nahuel-Apu/TNT-Nodejs-MongoDB).
